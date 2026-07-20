@@ -1,0 +1,10 @@
+node_modules
+.pnpm-store
+.next
+out
+.env*.local
+.env
+dist
+coverage
+*.tsbuildinfo
+*.7z

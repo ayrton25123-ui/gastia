@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CraftNode Hosting | Servidores Minecraft</title>
+  <meta name="description" content="Hosting de servidores Minecraft con activacion rapida, proteccion DDoS, panel facil y planes para Java y Bedrock.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="CraftNode inicio">
+      <span class="brand-mark" aria-hidden="true">CN</span>
+      <span>CraftNode</span>
+    </a>
+    <nav class="nav" aria-label="Navegacion principal">
+      <a href="#planes">Planes</a>
+      <a href="#rendimiento">Rendimiento</a>
+      <a href="#panel">Panel</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-cta" href="#contratar">
+      <span class="icon icon-cart" aria-hidden="true"></span>
+      Contratar
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-bg" src="assets/hero-minecraft-hosting.png" alt="Mundo voxel con infraestructura de servidores para hosting Minecraft">
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Hosting Minecraft Java + Bedrock</p>
+        <h1>Tu servidor listo para jugar en minutos.</h1>
+        <p class="hero-copy">Planes con NVMe, proteccion DDoS, backups automaticos y soporte para mods, plugins y mundos pesados.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#planes">
+            <span class="icon icon-server" aria-hidden="true"></span>
+            Ver planes
+          </a>
+          <a class="btn ghost" href="#contratar">
+            <span class="icon icon-message" aria-hidden="true"></span>
+            Pedir asesoria
+          </a>
+        </div>
+        <div class="hero-metrics" aria-label="Metricas destacadas">
+          <div>
+            <strong>99.9%</strong>
+            <span>uptime</span>
+          </div>
+          <div>
+            <strong>60s</strong>
+            <span>activacion</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>monitoreo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-band" aria-label="Beneficios principales">
+      <div>
+        <span class="icon icon-shield" aria-hidden="true"></span>
+        Anti-DDoS incluido
+      </div>
+      <div>
+        <span class="icon icon-chip" aria-hidden="true"></span>
+        CPU Ryzen alta frecuencia
+      </div>
+      <div>
+        <span class="icon icon-database" aria-hidden="true"></span>
+        Backups diarios
+      </div>
+      <div>
+        <span class="icon icon-plug" aria-hidden="true"></span>
+        Forge, Fabric, Paper y Purpur
+      </div>
+    </section>
+
+    <section class="section intro" id="rendimiento">
+      <div class="section-kicker">Rendimiento estable</div>
+      <div class="section-head">
+        <h2>Hecho para comunidades que no quieren lag.</h2>
+        <p>Separacion por nodos, almacenamiento NVMe y limites claros para que cada servidor tenga recursos reales, no promesas infladas.</p>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <span class="feature-icon icon icon-zap" aria-hidden="true"></span>
+          <h3>Bajo ping regional</h3>
+          <p>Rutas optimizadas para jugadores de Latinoamerica, con monitoreo de latencia y alertas en vivo.</p>
+        </article>
+        <article>
+          <span class="feature-icon icon icon-terminal" aria-hidden="true"></span>
+          <h3>Consola completa</h3>
+          <p>Acceso a logs, comandos, reinicios programados, variables de arranque y permisos por usuario.</p>
+        </article>
+        <article>
+          <span class="feature-icon icon icon-lock" aria-hidden="true"></span>
+          <h3>Seguridad incluida</h3>
+          <p>Firewall, proteccion de capa 4 y snapshots diarios para volver atras sin perder tu comunidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="plans section" id="planes">
+      <div class="section-kicker">Planes</div>
+      <div class="plans-top">
+        <div class="section-head">
+          <h2>Elegis la RAM. Nosotros nos ocupamos del resto.</h2>
+          <p>Cambia de plan cuando crezca tu servidor. Sin reinstalar el mundo ni perder configuraciones.</p>
+        </div>
+        <div class="billing" aria-label="Modo de facturacion">
+          <button class="billing-option is-active" type="button" data-billing="monthly">Mensual</button>
+          <button class="billing-option" type="button" data-billing="quarterly">Trimestral -10%</button>
+        </div>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <div class="plan-label">Starter</div>
+          <h3>Survival chico</h3>
+          <p class="plan-use">Para amigos, vanilla o plugins livianos.</p>
+          <div class="price" data-base="6"><span>USD</span> 6</div>
+          <ul>
+            <li>2 GB RAM</li>
+            <li>10 GB NVMe</li>
+            <li>Hasta 12 jugadores</li>
+            <li>1 backup diario</li>
+          </ul>
+          <a class="btn plan-btn" href="#contratar" data-plan="Starter">Elegir plan</a>
+        </article>
+        <article class="price-card featured">
+          <div class="badge">Mas vendido</div>
+          <div class="plan-label">Forge</div>
+          <h3>Mods y plugins</h3>
+          <p class="plan-use">Para SMP, Paper, Fabric o modpacks medianos.</p>
+          <div class="price" data-base="14"><span>USD</span> 14</div>
+          <ul>
+            <li>6 GB RAM</li>
+            <li>35 GB NVMe</li>
+            <li>Hasta 45 jugadores</li>
+            <li>Backups + subdominio</li>
+          </ul>
+          <a class="btn primary plan-btn" href="#contratar" data-plan="Forge">Elegir plan</a>
+        </article>
+        <article class="price-card">
+          <div class="plan-label">Network</div>
+          <h3>Comunidad grande</h3>
+          <p class="plan-use">Para networks, minijuegos o mundos pesados.</p>
+          <div class="price" data-base="28"><span>USD</span> 28</div>
+          <ul>
+            <li>12 GB RAM</li>
+            <li>80 GB NVMe</li>
+            <li>Jugadores ilimitados*</li>
+            <li>Prioridad de soporte</li>
+          </ul>
+          <a class="btn plan-btn" href="#contratar" data-plan="Network">Elegir plan</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel-section" id="panel">
+      <div class="panel-copy">
+        <div class="section-kicker">Panel de control</div>
+        <h2>Administracion simple para dueños y staff.</h2>
+        <p>Subi archivos, instala versiones, reinicia el servidor, revisa consumo y entrega accesos a tu equipo con permisos separados.</p>
+        <div class="check-list">
+          <span>Instalador de versiones</span>
+          <span>Administrador de archivos</span>
+          <span>Base de datos MySQL</span>
+          <span>Usuarios de staff</span>
+        </div>
+      </div>
+      <div class="console" aria-label="Vista simulada de consola de servidor">
+        <div class="console-bar">
+          <span></span><span></span><span></span>
+        </div>
+        <pre><code>[12:04:11] Server thread/INFO: Loading world "survival"
+[12:04:14] INFO: Protection enabled
+[12:04:18] INFO: 37 players online
+[12:04:20] TPS: 20.0 | RAM: 4.2GB / 6GB
+[12:04:22] Backup scheduled at 04:00</code></pre>
+      </div>
+    </section>
+
+    <section class="section addons">
+      <div class="section-kicker">Extras</div>
+      <div class="section-head">
+        <h2>Todo lo que suele pedir una comunidad.</h2>
+        <p>Servicios adicionales para vender rangos, publicar tu IP y crecer sin estar peleandote con la configuracion.</p>
+      </div>
+      <div class="addon-grid">
+        <article>
+          <h3>Setup inicial</h3>
+          <p>Instalamos tu version, plugins base, whitelist y reglas de arranque.</p>
+        </article>
+        <article>
+          <h3>Dominio propio</h3>
+          <p>Conectamos tu IP a play.tuservidor.com con DNS listo.</p>
+        </article>
+        <article>
+          <h3>Migracion gratis</h3>
+          <p>Traemos tu mundo desde otro hosting y validamos que levante bien.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section" id="contratar">
+      <div class="order-copy">
+        <div class="section-kicker">Contratar</div>
+        <h2>Contanos que servidor queres abrir.</h2>
+        <p>Recibis una recomendacion de plan segun jugadores, version, plugins y modpack. Ideal si todavia no sabes cuanta RAM necesitas.</p>
+      </div>
+      <form class="order-form" id="orderForm">
+        <label>
+          Nombre
+          <input type="text" name="name" placeholder="Tu nombre" required>
+        </label>
+        <label>
+          Email o Discord
+          <input type="text" name="contact" placeholder="usuario#0000 o email" required>
+        </label>
+        <label>
+          Plan
+          <select name="plan" id="planSelect">
+            <option>Starter</option>
+            <option selected>Forge</option>
+            <option>Network</option>
+            <option>No estoy seguro</option>
+          </select>
+        </label>
+        <label>
+          Jugadores estimados
+          <input type="number" name="players" min="2" max="500" value="30">
+        </label>
+        <label class="full">
+          Detalles del servidor
+          <textarea name="details" rows="4" placeholder="Version, modpack, plugins, pais de tus jugadores..."></textarea>
+        </label>
+        <button class="btn primary submit-btn" type="submit">
+          <span class="icon icon-send" aria-hidden="true"></span>
+          Solicitar cotizacion
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-kicker">FAQ</div>
+      <div class="faq-layout">
+        <h2>Preguntas antes de comprar</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Cuanto tarda en activarse?</summary>
+            <p>La activacion es automatica. Normalmente tenes el panel y los datos de acceso en menos de un minuto.</p>
+          </details>
+          <details>
+            <summary>Puedo instalar mods?</summary>
+            <p>Si. Soportamos Forge, Fabric, Quilt, Paper, Purpur y servidores vanilla.</p>
+          </details>
+          <details>
+            <summary>Hacen migracion desde otro hosting?</summary>
+            <p>Si. En planes Forge y Network migramos tu mundo y configuracion principal sin costo.</p>
+          </details>
+          <details>
+            <summary>Que pasa si necesito mas RAM?</summary>
+            <p>Se escala el plan desde el panel de soporte. Conservas archivos, IP, mundo y configuraciones.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>CraftNode Hosting</strong>
+      <span>Servicio independiente. No afiliado a Mojang ni Microsoft.</span>
+    </div>
+    <a href="#inicio">Volver arriba</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
